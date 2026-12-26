@@ -1,58 +1,30 @@
-Festival Sales Analysis (EDA Project)
+Festival Sales Analysis 
 
- Project Overview
+## Project Overview
+This project analyzes festival sales dataset to uncover customer purchasing behavior and key business insights .The analysis helps identify target customers, high-performing regions, product categories and support data-driven marketing decisions.
+This project combine EDA in python with an interactive power bi dashboard for business reporting.
 
-This project performs Exploratory Data Analysis (EDA) on a festival sales dataset to uncover customer purchasing behavior and key business insights.The analysis helps identify target customers, high-performing regions, and popular product categories.
+## PROJECT OBJECTIVES 
+- Analyzes sales pattern across customer demographics.
+- identify leading states and product caregories
+- compare sales by occupation and marital status.
+- build an interactive dashboard with key sales metrics.
 
--- Tech Stack
+## Tech Stack
+--PYTHON : Pandas, Numpy
+-- Data Visualization : Matplotlib, Seaborn
+-- Environment: jupyter notebook
+-- Business intelligence : Microsoft power BI
+-- DAX : measure and KPI Calculation
 
-- Python
-- Jupyter Notebook
-- Pandas
-- NumPy
-- Matplotlib
-- seaborn
-
--- Data Cleaning & Preprocessing:
-
-- Loaded dataset using Pandas
-- Checked structure using ".shape", ".head()", ".info()"
-- Handled missing values using ".isnull()" and ".dropna()"
-- Removed unnecessary columns
-- Renamed columns for clarity
-- Converted data types where required
-- Generated summary statistics using ".describe()"
-
----
-
-📊 Exploratory Data Analysis (EDA)
-
-Gender Analysis
-
-- Female customers contribute more to total sales
-
-  Age Group Analysis
-
-- Age group 26–35 years shows highest purchasing activity
-
-State-wise Analysis
-
-- Uttar Pradesh generate maximum orders and revenue
-
-Marital Status Analysis
-
-- Married women are the top buyers
-
-Occupation Analysis
-
-- IT and Healthcare sectors contribute significantly to sales
-
-Product Category Analysis
-
-- Top-performing categories:
-  - Food
-  - Clothing
-  - Electronics
+## PROJECT WORKFLOW 
+- Data Loading and Inspection
+- Data Cleaning and Preprocessing
+- Exploratory Data Analysis using Python
+- Data Visualization and Pattern Identification
+- Power BI dashboard development
+- DAX measure and interactive reporting
+- business insights and interpretation
 
 📁 Project Structure
 
@@ -60,8 +32,41 @@ Festival-Sales-Analysis/
 │
 ├── Festival Sales Data.csv
 ├── Festival analysis.ipynb
+|__ POWER BI /--festival sales analysis bi.pbix
 ├── README.md
 └── images/
+
+## Power Bi Dashboard
+The interactive dashboard contain two main analytical pages and a drill-through page.
+1.Sales overview
+ ![sales_overview](images/sales_overview.png)
+
+
+2.Customer & Product Analysis
+![customer_product_Analysis](images/customer_product_Analysis.png)
+
+
+## Key Business Insights
+-- Female customers contributed more to total sales than male customers.
+-- The 26–35 age group recorded the highest sales.
+-- Uttar Pradesh was the leading state in total sales.
+-- Food was the top-performing product category.
+-- Customers working in IT, followed by Healthcare, contributed significantly to sales.
+-- Married customers generated higher total sales than unmarried customers.
+
+# Key Performance Indicators
+KPI                               Result
+Total Sales                       106M
+Total Items Ordered                28K
+Total Customers                   3,752
+Average Sales per Item            3.80K
+
+#Dataset
+Original records: 11,251
+Records after cleaning: 11,231
+Columns: 13
+Unique customers: 3,752
+Repository Structure
 
 # images
 # gender_analysis
@@ -78,10 +83,8 @@ Festival-Sales-Analysis/
 ![state_orders](images/statevsorders.png)
 
 Conclusion
-This analysis provides valuable insights into customer demographics and purchasing patterns, helping businesses make data-driven decisions for better marketing and sales strategies.
+This project uses python and power bi to analyze festival sales, uncover customer purchasing patterns and identify top performing states and product categories. The interactive dashboard present key insights that can support  data-driven  marketing and business decision.
 
 Future Scope
-
-- Build interactive dashboards (Power BI / Tableau)
 - Apply machine learning for sales prediction
 - Perform customer segmentation
